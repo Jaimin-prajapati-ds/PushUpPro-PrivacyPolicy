@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PushUpPro - Privacy Policy & Terms</title>
+    <meta name="description" content="PushUpPro Privacy Policy and Terms of Service - AI-Powered Fitness App">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(135deg, #ff5722, #ff7043, #ff8a65);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(255, 87, 34, 0.3);
+        }
+
+        .logo {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 20px;
+        }
+
+        .last-updated {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 20px;
+            border-radius: 20px;
+            display: inline-block;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        .content {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+
+        .nav-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-tab {
+            padding: 12px 24px;
+            background: #f5f5f5;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            color: #666;
+            transition: all 0.3s ease;
+        }
+
+        .nav-tab:hover {
+            background: #ff5722;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .nav-tab.active {
+            background: #ff5722;
+            color: white;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        h2 {
+            color: #ff5722;
+            margin: 35px 0 20px;
+            font-size: 1.6rem;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #ff5722;
+            display: inline-block;
+        }
+
+        h3 {
+            color: #444;
+            margin: 25px 0 15px;
+            font-size: 1.2rem;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 30px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            color: #555;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+            padding: 20px;
+            border-left: 5px solid #ff5722;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .highlight strong {
+            color: #ff5722;
+        }
+
+        .info-box {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            padding: 20px;
+            border-left: 5px solid #2196f3;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, #fce4ec, #f8bbd9);
+            padding: 20px;
+            border-left: 5px solid #e91e63;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .success-box {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            padding: 20px;
+            border-left: 5px solid #4caf50;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .pricing-table th {
+            background: #ff5722;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .pricing-table td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .pricing-table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, #ff5722, #ff7043);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .contact-card h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .contact-card a {
+            color: white;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #ff5722;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            .nav-tabs {
+                gap: 8px;
+            }
+
+            .nav-tab {
+                padding: 10px 18px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">💪</div>
+            <h1>PushUpPro</h1>
+            <p class="subtitle">Privacy Policy & Terms of Service</p>
+            <span class="last-updated">Last Updated: June 20, 2026</span>
+        </header>
+
+        <div class="content">
+            <div class="nav-tabs">
+                <button class="nav-tab active" onclick="showSection('privacy')">Privacy Policy</button>
+                <button class="nav-tab" onclick="showSection('terms')">Terms of Service</button>
+                <button class="nav-tab" onclick="showSection('refund')">Refund Policy</button>
+                <button class="nav-tab" onclick="showSection('community')">Community Guidelines</button>
+                <button class="nav-tab" onclick="showSection('contact')">Contact</button>
+            </div>
+
+            <!-- Privacy Policy Section -->
+            <div id="privacy" class="section active">
+                <h2>Privacy Policy</h2>
+                <p>Welcome to PushUpPro. We are committed to protecting your personal information and your right to privacy.</p>
+
+                <h3>1. What Information Do We Collect?</h3>
+
+                <h3>📱 On-Device Camera Processing</h3>
+                <div class="success-box">
+                    <strong>Privacy First:</strong> Your camera is used exclusively for real-time push-up counting using Google ML Kit. All processing happens on your device. <strong>No video, images, or camera data is ever stored or transmitted.</strong>
+                </div>
+
+                <h3>👤 Personal Information You Provide</h3>
+                <ul>
+                    <li>Email address (via Google Sign-In)</li>
+                    <li>Username and display name</li>
+                    <li>Country/region</li>
+                    <li>Profile photo (optional)</li>
+                </ul>
+
+                <h3>📊 Workout Data</h3>
+                <ul>
+                    <li>Push-up counts and history</li>
+                    <li>Workout duration and frequency</li>
+                    <li>Streaks and achievements</li>
+                    <li>XP and level progression</li>
+                </ul>
+
+                <h3>📱 Automatically Collected</h3>
+                <ul>
+                    <li>Device ID (for analytics)</li>
+                    <li>Crash logs and performance data (via Firebase)</li>
+                    <li>App usage statistics (via Firebase Analytics)</li>
+                </ul>
+
+                <h3>🔒 Focus Guard Feature (Optional)</h3>
+                <div class="info-box">
+                    <strong>Focus Guard Privacy:</strong>
+                    <ul>
+                        <li>Optional feature - you choose to enable it</li>
+                        <li>Monitors app usage time only</li>
+                        <li>Does not access app content or messages</li>
+                        <li>All data processed on-device only</li>
+                        <li>Disable anytime in Settings</li>
+                    </ul>
+                </div>
+
+                <h3>2. How Do We Use Your Information?</h3>
+                <ul>
+                    <li>Provide app functionality (tracking reps, streaks, stats)</li>
+                    <li>Display leaderboards and social features</li>
+                    <li>Send workout reminders and notifications</li>
+                    <li>Deliver advertisements (via Google AdMob)</li>
+                    <li>Improve app performance and fix bugs</li>
+                </ul>
+
+                <h3>3. Data Sharing</h3>
+                <p>We share data only with:</p>
+                <ul>
+                    <li><strong>Google AdMob</strong> - For displaying advertisements</li>
+                    <li><strong>Firebase Analytics</strong> - For app analytics and crash reporting</li>
+                    <li><strong>Supabase</strong> - For user authentication and data storage</li>
+                </ul>
+                <div class="highlight">
+                    <strong>We do NOT sell your personal information to third parties.</strong>
+                </div>
+
+                <h3>4. Data Security</h3>
+                <ul>
+                    <li>All data encrypted in transit using TLS</li>
+                    <li>User IDs encrypted at rest using AES-256-GCM</li>
+                    <li>Camera data never leaves your device</li>
+                    <li>Focus Guard data processed locally only</li>
+                </ul>
+
+                <h3>5. Data Retention</h3>
+                <ul>
+                    <li><strong>Active accounts:</strong> Data kept while account is active</li>
+                    <li><strong>Inactive accounts:</strong> Deleted after 12 months</li>
+                    <li><strong>Account deletion:</strong> All data deleted within 30 days</li>
+                </ul>
+
+                <h3>6. Your Rights</h3>
+
+                <h3>For All Users:</h3>
+                <ul>
+                    <li>Access your personal data</li>
+                    <li>Correct inaccurate data</li>
+                    <li>Delete your account and data</li>
+                    <li>Export your data</li>
+                </ul>
+
+                <h3>For EU/UK Residents (GDPR):</h3>
+                <ul>
+                    <li>Right to access, rectification, erasure</li>
+                    <li>Right to data portability</li>
+                    <li>Right to object to processing</li>
+                    <li>Right to withdraw consent</li>
+                </ul>
+
+                <h3>For California Residents (CCPA):</h3>
+                <ul>
+                    <li>Right to know what data is collected</li>
+                    <li>Right to delete personal information</li>
+                    <li>Right to opt-out of data sale (we do not sell data)</li>
+                    <li>Non-discrimination for exercising rights</li>
+                </ul>
+
+                <h3>7. Children's Privacy</h3>
+                <div class="warning-box">
+                    <strong>COPPA Compliance:</strong> PushUpPro is not directed at children under 13. We do not knowingly collect data from children. If discovered, data is deleted immediately.
+                </div>
+
+                <h3>8. Advertising</h3>
+                <ul>
+                    <li>Free users see banner, interstitial, and rewarded ads</li>
+                    <li>Premium users enjoy ad-free experience</li>
+                    <li>You can opt-out of personalized ads in device settings</li>
+                </ul>
+
+                <h3>9. Changes to This Policy</h3>
+                <ul>
+                    <li>We may update this policy periodically</li>
+                    <li>Material changes will be notified in-app</li>
+                    <li>Continued use constitutes acceptance</li>
+                </ul>
+            </div>
+
+            <!-- Terms of Service Section -->
+            <div id="terms" class="section">
+                <h2>Terms of Service</h2>
+                <p>By using PushUpPro, you agree to these Terms and our Privacy Policy.</p>
+
+                <h3>1. Service Description</h3>
+                <p>PushUpPro is a fitness app that:</p>
+                <ul>
+                    <li>Counts push-ups using AI camera detection</li>
+                    <li>Tracks workouts and progress</li>
+                    <li>Provides leaderboards and social features</li>
+                    <li>Offers premium subscriptions</li>
+                </ul>
+
+                <h3>2. User Accounts</h3>
+                <ul>
+                    <li>You may create an account via Google Sign-In or as Guest</li>
+                    <li>You are responsible for your account security</li>
+                    <li>Guest data is stored locally and may be lost</li>
+                </ul>
+
+                <h3>3. Acceptable Use</h3>
+                <div class="warning-box">
+                    <strong>You agree NOT to:</strong>
+                    <ul>
+                        <li>Use the app for illegal purposes</li>
+                        <li>Hack, crack, or manipulate the app</li>
+                        <li>Use bots or automated tools</li>
+                        <li>Harass other users</li>
+                        <li>Cheat or fake workout data</li>
+                        <li>Create multiple accounts</li>
+                    </ul>
+                </div>
+
+                <h3>4. Premium Subscriptions</h3>
+                <table class="pricing-table">
+                    <tr>
+                        <th>Plan</th>
+                        <th>Price</th>
+                        <th>Benefits</th>
+                    </tr>
+                    <tr>
+                        <td>Monthly</td>
+                        <td>₹149/month</td>
+                        <td>Full access, billed monthly</td>
+                    </tr>
+                    <tr>
+                        <td>Yearly</td>
+                        <td>₹699/year</td>
+                        <td>Save 60% - Most Popular</td>
+                    </tr>
+                    <tr>
+                        <td>Lifetime</td>
+                        <td>₹1,999</td>
+                        <td>Pay once, own forever</td>
+                    </tr>
+                </table>
+
+                <h3>Premium Benefits:</h3>
+                <ul>
+                    <li>Double XP auto-boost</li>
+                    <li>Ad-free experience</li>
+                    <li>Exclusive themes</li>
+                    <li>Priority support</li>
+                    <li>5 streak shields</li>
+                    <li>Focus Guard Pro</li>
+                </ul>
+
+                <h3>Free Trial:</h3>
+                <ul>
+                    <li>3-day free trial for new subscribers</li>
+                    <li>Converts to paid unless cancelled 24 hours before</li>
+                </ul>
+
+                <h3>5. Advertising</h3>
+                <ul>
+                    <li>Free users see ads (banner, interstitial, rewarded)</li>
+                    <li>Rewarded ads are optional with benefits</li>
+                    <li>Premium users are ad-free</li>
+                </ul>
+
+                <h3>6. Focus Guard</h3>
+                <div class="info-box">
+                    <strong>Optional app-blocking feature:</strong>
+                    <ul>
+                        <li>Requires Usage Statistics permission</li>
+                        <li>Requires Draw Over Apps permission</li>
+                        <li>All monitoring happens on-device</li>
+                        <li>Disable anytime in Settings</li>
+                    </ul>
+                </div>
+
+                <h3>7. Social Features</h3>
+                <ul>
+                    <li>Leaderboards display username, country, and stats</li>
+                    <li>Friends can see your workout activity</li>
+                    <li>Guild members see guild contributions</li>
+                </ul>
+
+                <h3>8. Disclaimers</h3>
+                <div class="highlight">
+                    <strong>Important:</strong>
+                    <ul>
+                        <li>App is provided "as is" without warranties</li>
+                        <li>Push-up counting may not be 100% accurate</li>
+                        <li>Not compatible with all devices</li>
+                        <li>We are not responsible for injuries</li>
+                    </ul>
+                </div>
+
+                <h3>9. Health Disclaimer</h3>
+                <div class="warning-box">
+                    <strong>Health Warning:</strong> This is a fitness tracking tool, not medical advice. Consult a healthcare professional before exercise. You are responsible for your own safety.
+                </div>
+
+                <h3>10. Limitation of Liability</h3>
+                <ul>
+                    <li>Not liable for indirect damages</li>
+                    <li>Liability limited to amount paid in past 12 months</li>
+                    <li>Not responsible for health issues</li>
+                </ul>
+
+                <h3>11. Governing Law</h3>
+                <p>These Terms are governed by the laws of India.</p>
+
+                <h3>12. Changes to Terms</h3>
+                <ul>
+                    <li>We may update these Terms</li>
+                    <li>Continued use constitutes acceptance</li>
+                </ul>
+            </div>
+
+            <!-- Refund Policy Section -->
+            <div id="refund" class="section">
+                <h2>Refund Policy</h2>
+
+                <h3>Refund Eligibility</h3>
+                <table class="pricing-table">
+                    <tr>
+                        <th>Timeframe</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>Within 48 hours of purchase</td>
+                        <td>✅ Eligible for refund</td>
+                    </tr>
+                    <tr>
+                        <td>After 48 hours</td>
+                        <td>❌ Not eligible</td>
+                    </tr>
+                    <tr>
+                        <td>During free trial</td>
+                        <td>✅ No charge (cancel anytime)</td>
+                    </tr>
+                </table>
+
+                <h3>How to Request a Refund</h3>
+                <ol>
+                    <li><strong>Google Play Store:</strong> Account > Subscriptions > PushUpPro > Cancel</li>
+                    <li><strong>Direct Request:</strong> Email jaiminadac@gmail.com</li>
+                </ol>
+
+                <h3>Processing Time</h3>
+                <ul>
+                    <li><strong>Google Play:</strong> 1-5 business days</li>
+                    <li><strong>Direct request:</strong> 7-14 business days</li>
+                </ul>
+
+                <h3>Conditions</h3>
+                <div class="success-box">
+                    <strong>Eligible for Refund:</strong>
+                    <ul>
+                        <li>Technical issues preventing app usage</li>
+                        <li>Accidental purchase</li>
+                        <li>Dissatisfaction with app features</li>
+                        <li>Billing errors</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <strong>Not Eligible:</strong>
+                    <ul>
+                        <li>Change of mind after 48 hours</li>
+                        <li>Account terminated for Terms violation</li>
+                        <li>Partial subscription periods</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Community Guidelines Section -->
+            <div id="community" class="section">
+                <h2>Community Guidelines</h2>
+                <p>PushUpPro is a global fitness community. We want everyone to feel welcome, motivated, and safe.</p>
+
+                <h3>✅ Be Respectful</h3>
+                <ul>
+                    <li>Be kind and supportive</li>
+                    <li>Encourage others</li>
+                    <li>Celebrate achievements</li>
+                    <li>Help newcomers</li>
+                </ul>
+
+                <h3>❌ Don't</h3>
+                <ul>
+                    <li>Harass or bully others</li>
+                    <li>Use offensive language</li>
+                    <li>Discriminate based on race, gender, religion, etc.</li>
+                    <li>Threaten or intimidate others</li>
+                </ul>
+
+                <h3>🏆 Play Fair</h3>
+                <ul>
+                    <li>Use proper form</li>
+                    <li>Complete workouts honestly</li>
+                    <li>Compete with integrity</li>
+                </ul>
+
+                <h3>🚫 Don't</h3>
+                <ul>
+                    <li>Cheat or manipulate data</li>
+                    <li>Use bots or automated tools</li>
+                    <li>Create fake accounts</li>
+                    <li>Manipulate leaderboards</li>
+                </ul>
+
+                <h3>🔒 Protect Privacy</h3>
+                <ul>
+                    <li>Keep your account secure</li>
+                    <li>Report suspicious activity</li>
+                    <li>Respect others' privacy</li>
+                </ul>
+
+                <h3>📢 Report Violations</h3>
+                <p>Email: jaiminadac@gmail.com</p>
+                <p>Include: Username, violation type, evidence</p>
+
+                <h3>⚖️ Enforcement</h3>
+                <table class="pricing-table">
+                    <tr>
+                        <th>Violation</th>
+                        <th>Action</th>
+                    </tr>
+                    <tr>
+                        <td>First offense</td>
+                        <td>Warning</td>
+                    </tr>
+                    <tr>
+                        <td>Second offense</td>
+                        <td>Temporary suspension (7 days)</td>
+                    </tr>
+                    <tr>
+                        <td>Third offense</td>
+                        <td>Permanent ban</td>
+                    </tr>
+                </table>
+
+                <div class="warning-box">
+                    <strong>Immediate Ban Offenses:</strong>
+                    <ul>
+                        <li>Severe harassment or threats</li>
+                        <li>Sharing illegal content</li>
+                        <li>Hacking or exploiting the app</li>
+                        <li>Creating multiple accounts for manipulation</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div id="contact" class="section">
+                <h2>Contact Us</h2>
+
+                <div class="contact-card">
+                    <h3>📧 Get in Touch</h3>
+                    <p>For all inquiries:</p>
+                    <p><strong>Email:</strong> <a href="mailto:jaiminadac@gmail.com">jaiminadac@gmail.com</a></p>
+                    <p><strong>Response Time:</strong> Within 7 business days</p>
+                </div>
+
+                <h3>Subject Lines</h3>
+                <ul>
+                    <li><strong>Privacy Inquiry:</strong> Privacy Policy Inquiry</li>
+                    <li><strong>Terms Inquiry:</strong> Terms of Service Inquiry</li>
+                    <li><strong>Refund Request:</strong> Refund Request</li>
+                    <li><strong>Support:</strong> Support Request</li>
+                    <li><strong>Bug Report:</strong> Bug Report</li>
+                    <li><strong>Feature Request:</strong> Feature Request</li>
+                </ul>
+
+                <h3>What to Include</h3>
+                <ul>
+                    <li>Your username or email associated with account</li>
+                    <li>Detailed description of your inquiry</li>
+                    <li>Screenshots if applicable</li>
+                    <li>Steps to reproduce (for bugs)</li>
+                </ul>
+
+                <h3>Other Channels</h3>
+                <ul>
+                    <li><strong>Play Store:</strong> Leave a review or contact developer</li>
+                    <li><strong>In-App:</strong> Settings > Help & Support</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 PushUpPro. All rights reserved.</p>
+            <p>Made with ❤️ for fitness enthusiasts worldwide</p>
+        </footer>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Remove active class from all tabs
+            document.querySelectorAll('.nav-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
